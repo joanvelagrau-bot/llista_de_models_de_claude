@@ -1,0 +1,251 @@
+[
+  {
+    "familia": "Haiku",
+    "descripcion": "El modelo más rápido y económico de Claude.",
+    "imagen": "assets/img/Haiku.png",
+    "versiones": [
+      {
+        "version": "4.5",
+        "nombre": "Claude Haiku 4.5",
+        "contexto": 200000,
+        "salidaMaxima": 64000,
+        "precioEntrada": 1,
+        "precioSalida": 5,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.5",
+        "nombre": "Claude Haiku 5.5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 0.1,
+        "precioSalida": 0.5,
+        "nota": "Precio para prompts de hasta 100.000 tokens. Por encima: 0,50 $ entrada / 2,50 $ salida.",
+        "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+        "calificacion": 10
+      }
+    ],
+    "secciones": [
+      {
+        "titulo": "¿Por qué se llama Haiku?",
+        "texto": "El haiku es un poema japonés muy corto: solo tres versos, de 5, 7 y 5 sílabas. Por ejemplo:\n\nCae la lluvia (5)\nsobre el tejado viejo (7)\ncanta la noche (5)\n\nAnthropic pone a sus modelos nombres de obras de distinto tamaño. Como el haiku es el poema más corto, le toca al modelo más pequeño y rápido."
+      },
+      {
+        "titulo": "La imagen",
+        "texto": "He puesto una ola al estilo de los grabados japoneses, con un sol rojo detrás. Me recuerda a los haikus, que suelen hablar de la naturaleza, y a lo rápido que es el modelo."
+      },
+      {
+        "titulo": "¿Para qué sirve?",
+        "texto": "Para tareas con mucho trabajo repetido en las que lo importante es ir rápido y gastar poco: clasificar textos, sacar datos o decidir a dónde va cada petición. Los modelos grandes también lo usan como ayudante (subagente)."
+      }
+    ]
+  },
+  {
+    "familia": "Sonnet",
+    "descripcion": "El mejor equilibrio entre velocidad e inteligencia.",
+    "imagen": "assets/img/Sonnet.png",
+    "versiones": [
+      {
+        "version": "4.5",
+        "nombre": "Claude Sonnet 4.5",
+        "contexto": 200000,
+        "salidaMaxima": 64000,
+        "precioEntrada": 3,
+        "precioSalida": 15,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-4-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.6",
+        "nombre": "Claude Sonnet 4.6",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 3,
+        "precioSalida": 15,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5",
+        "nombre": "Claude Sonnet 5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 2,
+        "precioSalida": 10,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.5",
+        "nombre": "Claude Sonnet 5.5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 2,
+        "precioSalida": 10,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+        "calificacion": 10
+      }
+    ],
+    "secciones": [
+      {
+        "titulo": "¿Por qué se llama Sonnet?",
+        "texto": "Sonnet significa «soneto», un poema europeo de 14 versos, normalmente repartidos en 4 + 4 + 3 + 3. No es tan corto como un haiku ni tan largo como una gran obra, así que es el nombre del modelo del medio, entre Haiku y Opus."
+      },
+      {
+        "titulo": "La imagen",
+        "texto": "He puesto una pluma de escribir con la punta naranja, que es la herramienta de los poetas. Representa escribir bien y con constancia, que es para lo que más se usa Sonnet."
+      },
+      {
+        "titulo": "¿Para qué sirve?",
+        "texto": "Es el equilibrio entre velocidad e inteligencia. Sirve para el trabajo de cada día que necesita pensar más que con Haiku, como investigar, revisar documentos o redactar, sin tardar ni gastar tanto como con Opus."
+      }
+    ]
+  },
+  {
+    "familia": "Opus",
+    "descripcion": "Para programación y trabajo complejo de larga duración.",
+    "imagen": "assets/img/Opus.png",
+    "versiones": [
+      {
+        "version": "4.5",
+        "nombre": "Claude Opus 4.5",
+        "contexto": 200000,
+        "salidaMaxima": 64000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.6",
+        "nombre": "Claude Opus 4.6",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.7",
+        "nombre": "Claude Opus 4.7",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-7/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.8",
+        "nombre": "Claude Opus 4.8",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-8/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5",
+        "nombre": "Claude Opus 5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.5",
+        "nombre": "Claude Opus 5.5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 4,
+        "precioSalida": 20,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+        "calificacion": 10
+      }
+    ],
+    "secciones": [
+      {
+        "titulo": "¿Por qué se llama Opus?",
+        "texto": "Opus es una palabra en latín que significa «obra». Se usa para las obras grandes, como en «magnum opus», la obra maestra de un artista. Los compositores también numeran así sus obras: la Novena Sinfonía de Beethoven es su Op. 125. Por eso es el nombre del modelo grande."
+      },
+      {
+        "titulo": "La imagen",
+        "texto": "He puesto un libro abierto, que sería la gran obra. En las páginas hay un símbolo de código (</>) y un esquema de piezas conectadas, porque Opus se usa sobre todo para programar y para organizar trabajos largos."
+      },
+      {
+        "titulo": "¿Para qué sirve?",
+        "texto": "Para programar y para trabajos largos y complicados. No se queda con la primera respuesta: sigue investigando, revisa lo que hace y puede repartir el trabajo entre varios ayudantes. Anthropic dice que es el modelo por el que empezar si no sabes cuál elegir."
+      }
+    ]
+  },
+  {
+    "familia": "Fable",
+    "descripcion": "Para razonamiento exigente y tareas largas y complejas.",
+    "imagen": "assets/img/Fable.png",
+    "versiones": [
+      {
+        "version": "5",
+        "nombre": "Claude Fable 5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 10,
+        "precioSalida": 50,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/fable-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.1",
+        "nombre": "Claude Fable 5.1",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 10,
+        "precioSalida": 50,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.2",
+        "nombre": "Claude Fable 5.2",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 8,
+        "precioSalida": 40,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+        "calificacion": 10
+      }
+    ],
+    "secciones": [
+      {
+        "titulo": "¿Por qué se llama Fable?",
+        "texto": "Fable significa «fábula», que viene del latín fabula, «lo que se cuenta». Una fábula es una historia corta con moraleja, como «La cigarra y la hormiga». Fable es el mismo modelo que Claude Mythos, el más potente de Anthropic, pero con protecciones extra en temas delicados como la biología y la ciberseguridad. Por eso Fable sí está abierto al público."
+      },
+      {
+        "titulo": "La imagen",
+        "texto": "He puesto una mariposa de alas transparentes con un sol detrás. Es la mariposa de cristal (Greta oto), que da nombre al Proyecto Glasswing de Anthropic, donde se empezó a usar Mythos."
+      },
+      {
+        "titulo": "¿Para qué sirve?",
+        "texto": "Para los problemas más difíciles y los trabajos más largos. Puede pasar días con un problema, comprueba su propio trabajo y coordina a muchos ayudantes a la vez. Es el más potente pero también el más caro, así que se usa solo para lo más difícil."
+      }
+    ]
+  }
+]

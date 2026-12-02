@@ -1,0 +1,195 @@
+[
+  {
+    "familia": "Haiku",
+    "descripcion": "El modelo más rápido y económico de Claude.",
+    "imagen": "assets/img/haiku.png",
+    "versiones": [
+      {
+        "version": "4.5",
+        "nombre": "Claude Haiku 4.5",
+        "contexto": 200000,
+        "salidaMaxima": 64000,
+        "precioEntrada": 1,
+        "precioSalida": 5,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.5",
+        "nombre": "Claude Haiku 5.5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 0.10,
+        "precioSalida": 0.50,
+        "nota": "Precio para prompts de hasta 100.000 tokens. Por encima: 0,50 $ entrada / 2,50 $ salida.",
+        "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+        "calificacion": 10
+      }
+    ]
+  },
+  {
+    "familia": "Sonnet",
+    "descripcion": "El mejor equilibrio entre velocidad e inteligencia.",
+    "imagen": "assets/img/sonnet.png",
+    "versiones": [
+      {
+        "version": "4.5",
+        "nombre": "Claude Sonnet 4.5",
+        "contexto": 200000,
+        "salidaMaxima": 64000,
+        "precioEntrada": 3,
+        "precioSalida": 15,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-4-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.6",
+        "nombre": "Claude Sonnet 4.6",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 3,
+        "precioSalida": 15,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5",
+        "nombre": "Claude Sonnet 5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 2,
+        "precioSalida": 10,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.5",
+        "nombre": "Claude Sonnet 5.5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 2,
+        "precioSalida": 10,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+        "calificacion": 10
+      }
+    ]
+  },
+  {
+    "familia": "Opus",
+    "descripcion": "Para programación y trabajo complejo de larga duración.",
+    "imagen": "assets/img/opus.png",
+    "versiones": [
+      {
+        "version": "4.5",
+        "nombre": "Claude Opus 4.5",
+        "contexto": 200000,
+        "salidaMaxima": 64000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.6",
+        "nombre": "Claude Opus 4.6",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.7",
+        "nombre": "Claude Opus 4.7",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-7/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "4.8",
+        "nombre": "Claude Opus 4.8",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-4-8/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5",
+        "nombre": "Claude Opus 5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 5,
+        "precioSalida": 25,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.5",
+        "nombre": "Claude Opus 5.5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 4,
+        "precioSalida": 20,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+        "calificacion": 10
+      }
+    ]
+  },
+  {
+    "familia": "Fable",
+    "descripcion": "Para razonamiento exigente y tareas largas y complejas.",
+    "imagen": "assets/img/fable.png",
+    "versiones": [
+      {
+        "version": "5",
+        "nombre": "Claude Fable 5",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 10,
+        "precioSalida": 50,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/fable-5/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.1",
+        "nombre": "Claude Fable 5.1",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 10,
+        "precioSalida": 50,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
+        "calificacion": 10
+      },
+      {
+        "version": "5.2",
+        "nombre": "Claude Fable 5.2",
+        "contexto": 1000000,
+        "salidaMaxima": 128000,
+        "precioEntrada": 8,
+        "precioSalida": 40,
+        "nota": "",
+        "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+        "calificacion": 10
+      }
+    ]
+  }
+]
